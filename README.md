@@ -1,4 +1,4 @@
-# CPool_Tree_2026
+# CPool_Tree_$ACADEMIC2026
 
 ## 📌 Description
 
